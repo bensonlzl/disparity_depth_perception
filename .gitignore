@@ -1,0 +1,7 @@
+images/*
+obj/*
+vivado*
+clockinfo.txt
+*__pycache__/*
+sim/sim_build/*
+.Xil/*
